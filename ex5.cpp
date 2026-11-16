@@ -8,7 +8,7 @@ int main() {
     cout << "Enter a number: ";
     cin >> n;
     
-    while (n > 0) {
+    while (n < 0) {
     cout << n << " ";
     n--;
     cout << "\n";
